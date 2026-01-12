@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "bluvolt",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "3fd666a7-5e5a-471f-b77a-dfc39214d579",
+			"database_name": "bluvolt"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
